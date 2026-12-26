@@ -1,4 +1,3 @@
-pom.xml
 src/main/resources/plugin.yml
 src/main/resources/config.yml
 src/main/java/com/bloopmc/xrayguard/MiningStats.java
